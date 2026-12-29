@@ -1,0 +1,1475 @@
+Script started on 2026-12-29 14:29:38+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ dpks -s fitr[K[Krewsl[K[K[K[K[K[K[K[K[K[K[K[K[K[Kpkg -s fi
+Display all 190 possibilities? (y or n)
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ dpkg -s fire
+Display all 117 possibilities? (y or n)
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ dpkg -s firewal
+firewalk         firewall-applet  firewall-config  firewalld        firewalld-tests  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ dpkg -s firewala[Kld
+[?2004lPackage: firewalld
+Status: install ok installed
+Priority: optional
+Section: net
+Installed-Size: 2407
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 1.1.1-1ubuntu1
+Depends: dbus, gir1.2-glib-2.0, gir1.2-nm-1.0, policykit-1, python3-dbus, python3-gi, python3-nftables (>= 0.9.3-2~), python3-firewall (= 1.1.1-1ubuntu1), python3:any
+Recommends: ipset, iptables, python3-cap-ng
+Conffiles:
+ /etc/firewalld/firewalld.conf 5af7d7f1bd4c0db1ac63b90757b8e944
+ /etc/firewalld/lockdown-whitelist.xml 83ac547c0b190ae17dcd16eb9d2e6f12
+ /etc/logrotate.d/firewalld 1807a9d374ef509073a3b3552f8c29ea
+Description: dynamically managed firewall with support for network zones
+ firewalld is a dynamically managed firewall daemon with support for
+ network/firewall zones to define the trust level of network connections
+ or interfaces. It has support for IPv4, IPv6 firewall settings and for
+ ethernet bridges and has a separation of runtime and persistent
+ configuration options.
+ It also provides a D-Bus interface for services or applications to add
+ and apply firewall rules on-the-fly.
+Original-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Homepage: https://www.firewalld.org/
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ dpkg -s firewalld[Kwhich firewall-cmd 
+[?2004l/usr/bin/firewall-cmd
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ apt policy fire
+Display all 118 possibilities? (y or n)
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ apt policy firea[Kwallll[K[K
+firewall-applet  firewall-config  firewalld        firewalld-tests  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ apt policy firewall[Cd
+[?2004lfirewalld:
+  Installed: 1.1.1-1ubuntu1
+  Candidate: 1.1.1-1ubuntu1
+  Version table:
+ *** 1.1.1-1ubuntu1 500
+        500 http://eg.archive.ubuntu.com/ubuntu jammy/universe amd64 Packages
+        500 http://eg.archive.ubuntu.com/ubuntu jammy/universe i386 Packages
+        100 /var/lib/dpkg/status
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ systemcct[K[Ktl status fr[Kirewalld.service 
+[?2004l[?1h=[0;1;32m●[0m firewalld.service - firewalld - dynamic firewall daemon[m
+     Loaded: loaded (/lib/systemd/system/firewalld.service; enabled; vendor preset: enabled)[m
+     Active: [0;1;32mactive (running)[0m since Fri 2026-12-25 10:35:19 EET; 4 days ago[m
+       Docs: man:firewalld(1)[m
+   Main PID: 735 (firewalld)[m
+      Tasks: 2 (limit: 7552)[m
+     Memory: 33.3M[m
+        CPU: 13.626s[m
+     CGroup: /system.slice/firewalld.service[m
+             └─735 /usr/bin/python3 /usr/sbin/firewalld --nofork --nopid[m
+[m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t filter -X DOCKER-ISOLATION' fa[m[7m>[27m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t filter -F DOCKER-INGRESS' fail[m[7m>[27m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t filter -X DOCKER-INGRESS' fail[m[7m>[27m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t nat -D PREROUTING -m addrtype [m[7m>[27m
+                                          [0;1;38;5;185mTry `ip6tables -h' or 'ip6tables --help' for more information.[0m[m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t nat -D OUTPUT -m addrtype --ds[m[7m>[27m
+                                          [0;1;38;5;185mTry `ip6tables -h' or 'ip6tables --help' for more information.[0m[m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t nat -D OUTPUT -m addrtype --ds[m[7m>[27m
+                                          [0;1;38;5;185mTry `ip6tables -h' or 'ip6tables --help' for more information.[0m[m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t nat -D PREROUTING' failed: ip6[m[7m>[27m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t nat -D OUTPUT' failed: ip6tabl[m[7m>[27m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t nat -F DOCKER-INGRESS' failed:[m[7m>[27m
+ديس 25 10:35:31 lab-vm firewalld[735]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mWARNING: COMMAND_FAILED: '/usr/sbin/ip6tables -w10 -t nat -X DOCKER-INGRESS' failed:[m[7m>[27m
+[7mlines 1-24/24 (END)[27m[K[K[?1l>[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ systemctl is-active d[Kfore[K[K[Kirewalld.service w[K
+[?2004lactive
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ systemctl is-active firewalld.service [1P[1P[1P[1P[1P[1P[1@e[1@n[1@a[4@bled
+[?2004lenabled
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 14:31:40+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 14:33:00+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --list-zo[K[K
+--list-all                          --list-lockdown-whitelist-commands  --list-protocols
+--list-all-zones                    --list-lockdown-whitelist-contexts  --list-rich-rules
+--list-forward-ports                --list-lockdown-whitelist-uids      --list-services
+--list-icmp-blocks                  --list-lockdown-whitelist-users     --list-source-ports
+--list-interfaces                   --list-ports                        --list-sources
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --list-all
+--list-all        --list-all-zones  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --list-all
+--list-all        --list-all-zones  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --list-all-zones 
+[?2004l[91mAuthorization failed.
+    Make sure polkit agent is running or run the application as superuser.[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --list-all-zones [1@s[1@u[1@d[1@o[1@ 
+[?2004lblock
+  target: %%REJECT%%
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+dmz
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+docker (active)
+  target: ACCEPT
+  icmp-block-inversion: no
+  interfaces: docker0
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+drop
+  target: DROP
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+external
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: yes
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+home
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client mdns samba-client ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+internal
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client mdns samba-client ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+nm-shared
+  target: ACCEPT
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcp dns ssh
+  ports: 
+  protocols: icmp ipv6-icmp
+  forward: no
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+	rule priority="32767" reject
+
+public (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+trusted
+  target: ACCEPT
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+work
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ 
+[?2004l[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd lis[K[K[K-ac[K[K-list-ac[K[K
+--list-all                          --list-lockdown-whitelist-commands  --list-protocols
+--list-all-zones                    --list-lockdown-whitelist-contexts  --list-rich-rules
+--list-forward-ports                --list-lockdown-whitelist-uids      --list-services
+--list-icmp-blocks                  --list-lockdown-whitelist-users     --list-source-ports
+--list-interfaces                   --list-ports                        --list-sources
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --list-[K[K[K[K[Kac[K[K
+Display all 100 possibilities? (y or n)
+--add-forward                         --info-icmptype=                      --query-masquerade
+--add-forward-port=                   --info-ipset=                         --query-panic
+--add-icmp-block=                     --info-service=                       --query-port=
+--add-icmp-block-inversion            --info-zone=                          --query-protocol=
+--add-interface=                      --list-all                            --query-rich-rule=
+--add-lockdown-whitelist-command=     --list-all-zones                      --query-service=
+--add-lockdown-whitelist-context=     --list-forward-ports                  --query-source=
+--add-lockdown-whitelist-uid=         --list-icmp-blocks                    --query-source-port=
+--add-lockdown-whitelist-user=        --list-interfaces                     --reload
+--add-masquerade                      --list-lockdown-whitelist-commands    --remove-forward
+--add-port=                           --list-lockdown-whitelist-contexts    --remove-forward-port=
+--add-protocol=                       --list-lockdown-whitelist-uids        --remove-icmp-block=
+--add-rich-rule=                      --list-lockdown-whitelist-users       --remove-icmp-block-inversion
+--add-service=                        --list-ports                          --remove-interface=
+--add-source=                         --list-protocols                      --remove-lockdown-whitelist-command=
+--add-source-port=                    --list-rich-rules                     --remove-lockdown-whitelist-context=
+--change-interface=                   --list-services                       --remove-lockdown-whitelist-uid=
+--change-source=                      --list-source-ports                   --remove-lockdown-whitelist-user=
+--change-zone=                        --list-sources                        --remove-masquerade
+--complete-reload                     --lockdown-off                        --remove-port=
+--direct                              --lockdown-on                         --remove-protocol=
+--get-active-zones                    --panic-off                           --remove-rich-rule=
+--get-default-zone                    --panic-on                            --remove-service=
+--get-description                     --permanent                           --remove-source=
+--get-helpers                         --query-forward                       --remove-source-port=
+--get-icmptypes                       --query-forward-port=                 --set-default-zone=
+--get-ipset-types                     --query-icmp-block=                   --set-description=
+--get-log-denied                      --query-icmp-block-inversion          --set-log-denied=
+--get-services                        --query-interface=                    --set-short=
+--get-short                           --query-lockdown                      --state
+--More--[K--get-zone-of-interface=              --query-lockdown-whitelist-command=   --version
+--get-zones                           --query-lockdown-whitelist-context=   --zone=
+--help                                --query-lockdown-whitelist-uid=       
+--info-helper=                        --query-lockdown-whitelist-user=      
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --get-active-zones 
+[?2004ldocker
+  interfaces: docker0
+public
+  interfaces: ens37 ens33
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --get-active-zones [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kfirewall-cmd --get-active-zones --
+Display all 100 possibilities? (y or n)
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --get-active-zones --[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kinfo-zone=public 
+[?2004l[91mAuthorization failed.
+    Make sure polkit agent is running or run the application as superuser.[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --info-zone=public [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@s[1@u[1@d[1@o[1@ 
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [K[K[K[K[K[K[Kdocker 
+[?2004ldocker (active)
+  target: ACCEPT
+  icmp-block-inversion: no
+  interfaces: docker0
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 14:35:56+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 14:38:02+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ ip route 
+[?2004ldefault via 192.168.133.2 dev ens37 proto dhcp metric 100 
+default via 192.168.133.2 dev ens33 proto dhcp metric 101 
+169.254.0.0/16 dev ens37 scope link metric 1000 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+192.168.133.0/24 dev ens37 proto kernel scope link src 192.168.133.129 metric 100 
+192.168.133.0/24 dev ens33 proto kernel scope link src 192.168.133.128 metric 101 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --
+Display all 100 possibilities? (y or n)
+--add-forward                         --info-icmptype=                      --query-masquerade
+--add-forward-port=                   --info-ipset=                         --query-panic
+--add-icmp-block=                     --info-service=                       --query-port=
+--add-icmp-block-inversion            --info-zone=                          --query-protocol=
+--add-interface=                      --list-all                            --query-rich-rule=
+--add-lockdown-whitelist-command=     --list-all-zones                      --query-service=
+--add-lockdown-whitelist-context=     --list-forward-ports                  --query-source=
+--add-lockdown-whitelist-uid=         --list-icmp-blocks                    --query-source-port=
+--add-lockdown-whitelist-user=        --list-interfaces                     --reload
+--add-masquerade                      --list-lockdown-whitelist-commands    --remove-forward
+--add-port=                           --list-lockdown-whitelist-contexts    --remove-forward-port=
+--add-protocol=                       --list-lockdown-whitelist-uids        --remove-icmp-block=
+--add-rich-rule=                      --list-lockdown-whitelist-users       --remove-icmp-block-inversion
+--add-service=                        --list-ports                          --remove-interface=
+--add-source=                         --list-protocols                      --remove-lockdown-whitelist-command=
+--add-source-port=                    --list-rich-rules                     --remove-lockdown-whitelist-context=
+--change-interface=                   --list-services                       --remove-lockdown-whitelist-uid=
+--change-source=                      --list-source-ports                   --remove-lockdown-whitelist-user=
+--change-zone=                        --list-sources                        --remove-masquerade
+--complete-reload                     --lockdown-off                        --remove-port=
+--direct                              --lockdown-on                         --remove-protocol=
+--get-active-zones                    --panic-off                           --remove-rich-rule=
+--get-default-zone                    --panic-on                            --remove-service=
+--get-description                     --permanent                           --remove-source=
+--get-helpers                         --query-forward                       --remove-source-port=
+--get-icmptypes                       --query-forward-port=                 --set-default-zone=
+--get-ipset-types                     --query-icmp-block=                   --set-description=
+--get-log-denied                      --query-icmp-block-inversion          --set-log-denied=
+--get-services                        --query-interface=                    --set-short=
+--get-short                           --query-lockdown                      --state
+--More--[K--get-zone-of-interface=              --query-lockdown-whitelist-command=   --version
+--get-zones                           --query-lockdown-whitelist-context=   --zone=
+--help                                --query-lockdown-whitelist-uid=       
+--info-helper=                        --query-lockdown-whitelist-user=      
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --get-zone-of-interface=ens3
+ens33  ens37  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --get-zone-of-interface=ens32[K3
+[?2004lpublic
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --get-zone-of-interface=ens33[K[K[K[K[Kdocker
+[?2004l[91mno zone[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 14:39:17+02:00 [COMMAND_EXIT_CODE="2"]
+Script started on 2026-12-29 14:40:41+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ fire-[Kwall-cmd --info-zone=public i[K
+[?2004l[91mAuthorization failed.
+    Make sure polkit agent is running or run the application as superuser.[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --info-zone=public [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@s[1@u[1@d[1@o[1@ 
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K--
+Display all 100 possibilities? (y or n)
+--add-forward                         --info-icmptype=                      --query-masquerade
+--add-forward-port=                   --info-ipset=                         --query-panic
+--add-icmp-block=                     --info-service=                       --query-port=
+--add-icmp-block-inversion            --info-zone=                          --query-protocol=
+--add-interface=                      --list-all                            --query-rich-rule=
+--add-lockdown-whitelist-command=     --list-all-zones                      --query-service=
+--add-lockdown-whitelist-context=     --list-forward-ports                  --query-source=
+--add-lockdown-whitelist-uid=         --list-icmp-blocks                    --query-source-port=
+--add-lockdown-whitelist-user=        --list-interfaces                     --reload
+--add-masquerade                      --list-lockdown-whitelist-commands    --remove-forward
+--add-port=                           --list-lockdown-whitelist-contexts    --remove-forward-port=
+--add-protocol=                       --list-lockdown-whitelist-uids        --remove-icmp-block=
+--add-rich-rule=                      --list-lockdown-whitelist-users       --remove-icmp-block-inversion
+--add-service=                        --list-ports                          --remove-interface=
+--add-source=                         --list-protocols                      --remove-lockdown-whitelist-command=
+--add-source-port=                    --list-rich-rules                     --remove-lockdown-whitelist-context=
+--change-interface=                   --list-services                       --remove-lockdown-whitelist-uid=
+--change-source=                      --list-source-ports                   --remove-lockdown-whitelist-user=
+--change-zone=                        --list-sources                        --remove-masquerade
+--complete-reload                     --lockdown-off                        --remove-port=
+--direct                              --lockdown-on                         --remove-protocol=
+--get-active-zones                    --panic-off                           --remove-rich-rule=
+--get-default-zone                    --panic-on                            --remove-service=
+--get-description                     --permanent                           --remove-source=
+--get-helpers                         --query-forward                       --remove-source-port=
+--get-icmptypes                       --query-forward-port=                 --set-default-zone=
+--get-ipset-types                     --query-icmp-block=                   --set-description=
+--get-log-denied                      --query-icmp-block-inversion          --set-log-denied=
+--get-services                        --query-interface=                    --set-short=
+--get-short                           --query-lockdown                      --state
+--More--[K--get-zone-of-interface=              --query-lockdown-whitelist-command=   --version
+--get-zones                           --query-lockdown-whitelist-context=   --zone=
+--help                                --query-lockdown-whitelist-uid=       
+--info-helper=                        --query-lockdown-whitelist-user=      
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --get-services http
+[?2004lusage: see firewall-cmd man page
+firewall-cmd: error: unrecognized arguments: http
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --get-services http [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kas[Kdd-port=80/tcp 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-port=80/tcp get-services httpinfo-zone=public [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[5P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[91mAuthorization failed.
+    Make sure polkit agent is running or run the application as superuser.[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ firewall-cmd --info-zone=public [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@u[1@c[1@o[1P[1P[1P[1@s[1@u[1@c[1@o[1@ 
+[?2004lCommand 'suco' not found, did you mean:
+  command 'suck' from deb suck (4.3.4-1build1)
+  command 'syco' from deb emboss (6.6.0+dfsg-11ubuntu1)
+  command 'sudo' from deb sudo (1.9.9-1ubuntu2.6)
+  command 'sudo' from deb sudo-ldap (1.9.9-1ubuntu2.6)
+  command 'sumo' from deb sumo (1.12.0+dfsg1-1)
+Try: sudo apt install <deb name>
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ suco firewall-cmd --info-zone=public [1P[1@d
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp 80/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cc[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[5P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[4@sudo firewall-cmd --add-port=80/tcp[C[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P [1P [Kservice=hrp[K[Ktpp[K[Ktp
+[?2004l[91mWarning: ALREADY_ENABLED: 'http' already in 'public'[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 14:42:41+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 14:44:57+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ fire[K[K[K[Ksudo firewall-cmd --
+Display all 100 possibilities? (y or n)
+--add-forward                         --info-icmptype=                      --query-masquerade
+--add-forward-port=                   --info-ipset=                         --query-panic
+--add-icmp-block=                     --info-service=                       --query-port=
+--add-icmp-block-inversion            --info-zone=                          --query-protocol=
+--add-interface=                      --list-all                            --query-rich-rule=
+--add-lockdown-whitelist-command=     --list-all-zones                      --query-service=
+--add-lockdown-whitelist-context=     --list-forward-ports                  --query-source=
+--add-lockdown-whitelist-uid=         --list-icmp-blocks                    --query-source-port=
+--add-lockdown-whitelist-user=        --list-interfaces                     --reload
+--add-masquerade                      --list-lockdown-whitelist-commands    --remove-forward
+--add-port=                           --list-lockdown-whitelist-contexts    --remove-forward-port=
+--add-protocol=                       --list-lockdown-whitelist-uids        --remove-icmp-block=
+--add-rich-rule=                      --list-lockdown-whitelist-users       --remove-icmp-block-inversion
+--add-service=                        --list-ports                          --remove-interface=
+--add-source=                         --list-protocols                      --remove-lockdown-whitelist-command=
+--add-source-port=                    --list-rich-rules                     --remove-lockdown-whitelist-context=
+--change-interface=                   --list-services                       --remove-lockdown-whitelist-uid=
+--change-source=                      --list-source-ports                   --remove-lockdown-whitelist-user=
+--change-zone=                        --list-sources                        --remove-masquerade
+--complete-reload                     --lockdown-off                        --remove-port=
+--direct                              --lockdown-on                         --remove-protocol=
+--get-active-zones                    --panic-off                           --remove-rich-rule=
+--get-default-zone                    --panic-on                            --remove-service=
+--get-description                     --permanent                           --remove-source=
+--get-helpers                         --query-forward                       --remove-source-port=
+--get-icmptypes                       --query-forward-port=                 --set-default-zone=
+--get-ipset-types                     --query-icmp-block=                   --set-description=
+--get-log-denied                      --query-icmp-block-inversion          --set-log-denied=
+--get-services                        --query-interface=                    --set-short=
+--get-short                           --query-lockdown                      --state
+--More--[K--get-zone-of-interface=              --query-lockdown-whitelist-command=   --version
+--get-zones                           --query-lockdown-whitelist-context=   --zone=
+--help                                --query-lockdown-whitelist-uid=       
+--info-helper=                        --query-lockdown-whitelist-user=      
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --[K[K[K[Kd em[K[Krem[K[K[K--remove-port=80/tco[Kp 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-port=80/tcp [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K-lsi[K[Kist-
+--list-all                          --list-lockdown-whitelist-commands  --list-protocols
+--list-all-zones                    --list-lockdown-whitelist-contexts  --list-rich-rules
+--list-forward-ports                --list-lockdown-whitelist-uids      --list-services
+--list-icmp-blocks                  --list-lockdown-whitelist-users     --list-source-ports
+--list-interfaces                   --list-ports                        --list-sources
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --list-exit [Ksudo firewall-cmd --add-service=httpinfo-zone=public [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cc[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 14:49:03+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 14:51:48+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd  [K--rep[Kmove-port=8080/tcp 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-port=8080/tcp [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kliz[K[K[Kinfo-zone=public 
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [4@remove-port=8080/tcp[C[1P[1P[1P[1P[1P[1P[1@a[1@d[1@d
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-port=8080/tcp [1Pinfo-zone=public[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --lis[K[K[K
+Display all 100 possibilities? (y or n)
+--add-forward                         --info-icmptype=                      --query-masquerade
+--add-forward-port=                   --info-ipset=                         --query-panic
+--add-icmp-block=                     --info-service=                       --query-port=
+--add-icmp-block-inversion            --info-zone=                          --query-protocol=
+--add-interface=                      --list-all                            --query-rich-rule=
+--add-lockdown-whitelist-command=     --list-all-zones                      --query-service=
+--add-lockdown-whitelist-context=     --list-forward-ports                  --query-source=
+--add-lockdown-whitelist-uid=         --list-icmp-blocks                    --query-source-port=
+--add-lockdown-whitelist-user=        --list-interfaces                     --reload
+--add-masquerade                      --list-lockdown-whitelist-commands    --remove-forward
+--add-port=                           --list-lockdown-whitelist-contexts    --remove-forward-port=
+--add-protocol=                       --list-lockdown-whitelist-uids        --remove-icmp-block=
+--add-rich-rule=                      --list-lockdown-whitelist-users       --remove-icmp-block-inversion
+--add-service=                        --list-ports                          --remove-interface=
+--add-source=                         --list-protocols                      --remove-lockdown-whitelist-command=
+--add-source-port=                    --list-rich-rules                     --remove-lockdown-whitelist-context=
+--change-interface=                   --list-services                       --remove-lockdown-whitelist-uid=
+--change-source=                      --list-source-ports                   --remove-lockdown-whitelist-user=
+--change-zone=                        --list-sources                        --remove-masquerade
+--complete-reload                     --lockdown-off                        --remove-port=
+--direct                              --lockdown-on                         --remove-protocol=
+--get-active-zones                    --panic-off                           --remove-rich-rule=
+--get-default-zone                    --panic-on                            --remove-service=
+--get-description                     --permanent                           --remove-source=
+--get-helpers                         --query-forward                       --remove-source-port=
+--get-icmptypes                       --query-forward-port=                 --set-default-zone=
+--get-ipset-types                     --query-icmp-block=                   --set-description=
+--get-log-denied                      --query-icmp-block-inversion          --set-log-denied=
+--get-services                        --query-interface=                    --set-short=
+--get-short                           --query-lockdown                      --state
+--More--[K--get-zone-of-interface=              --query-lockdown-whitelist-command=   --version
+--get-zones                           --query-lockdown-whitelist-context=   --zone=
+--help                                --query-lockdown-whitelist-uid=       
+--info-helper=                        --query-lockdown-whitelist-user=      
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --query-port=8080/r[Ktcp 
+[?2004lyes
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --query-port=8080/tcp [1P[1P[1@3[1@4
+[?2004lno
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 14:53:15+02:00 [COMMAND_EXIT_CODE="1"]
+Script started on 2026-12-29 14:54:22+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firew[Kwall-cmd --remove-service=http 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=http [C[1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P [1P q u ery- s e rvice= h t t p 
+[?2004lno
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --query-service=http [1P [1P [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ksudo in[K[Kfirewall-cmd --query-service=ht [3@remove-service=http[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kinfo-zone=h[K[K[K[K[K[K[K[K[K[Knfo-zone=public v[K
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client https nfs ssh
+  ports: 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 14:55:24+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 15:00:37+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo fo[Kirewall [K-cmf [K[Kd --remove-service=https --permanent 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=https --permanent [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit [K[48@sudo firewall-cmd --remove-service=https --permanen[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit [K[32@sudo firewall-cmd --info-zone=public[Cquery-service=ht[Cinfo-zone=public[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client https nfs ssh
+  ports: 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo re[K[Kfire
+firefox               firewall-cmd          firewalld             
+firefox.geckodriver   firewall-config       firewall-offline-cmd  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --reload 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --reload [10@info-zone=public[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sir[K[K[Kfirewall[K[K[K[K[K[K[K[Ksd[Kudo gire[K[K[Kfi[K[Kfi[K[K[Kfirewall-cmd --af[Kdd-service=https --permanent 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=https --permanent [13Pinfo-zone=public[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [13@add-service=https --permanent[C[13Pinfo-zone=public[C[10Preload[C
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --reload [10@info-zone=public[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ w[Kexi [Kt 
+[?2004lexit
+
+Script done on 2026-12-29 15:02:52+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 15:09:13+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ apt install [1@s[1@u[1@d[1@o[1@ [C[C[C[C[C[C[C[C[C[C[C[Cfirewalld
+[?2004lReading package lists... 0%Reading package lists... 100%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+firewalld is already the newest version (1.1.1-1ubuntu1).
+The following packages were automatically installed and are no longer required:
+  apache2-bin apache2-data apache2-utils libapr1 libaprutil1 libaprutil1-dbd-sqlite3 libaprutil1-ldap
+Use 'sudo apt autoremove' to remove them.
+0 upgraded, 0 newly installed, 0 to remove and 171 not upgraded.
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo ufw 
+allow      default    deny       --dry-run  --force    insert     logging    reject     reset      show       version
+app        delete     disable    enable     --help     limit      prepend    reload     route      status     
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo ufw 
+allow      default    deny       --dry-run  --force    insert     logging    reject     reset      show       version
+app        delete     disable    enable     --help     limit      prepend    reload     route      status     
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo ufw status 
+[?2004lStatus: inactive
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ systecm[K[Kmctl start fo[Kirewa[K[K[K[K[K[K[K[K[K[K[K[Kenavl[K[Kble --now fo[Kirewalld
+[?2004l[1;31m==== AUTHENTICATING FOR org.freedesktop.systemd1.manage-unit-files ===
+[0mAuthentication is required to manage system service or unit files.
+Multiple identities can be used for authentication:
+ 1.  ahmed,,, (ahmed)
+ 2.  ,,, (opsadmin)
+ 3.  backup
+ 4.  ,,, (backupadmin)
+ 5.  ,,, (devops2)
+ 6.  ,,, (devops1)
+ 7.  ,,, (c2_editor)
+ 8.  c6_writer
+ 9.  ,,, (c6_recovery)
+ 10.  ,,, (user)
+ 11.  netops
+Choose identity to authenticate as (1-11): ^C
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ systemctl enable --now firewalld[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@s[1@u[1@d[1@o[1@ 
+[?2004l[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo fitr[K[Krewall-cmd --list-all
+--list-all        --list-all-zones  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --list-all
+--list-all        --list-all-zones  
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --list-all-x[Kzones 
+[?2004lblock
+  target: %%REJECT%%
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+dmz
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+docker (active)
+  target: ACCEPT
+  icmp-block-inversion: no
+  interfaces: docker0
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+drop
+  target: DROP
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+external
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: yes
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+home
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client mdns samba-client ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+internal
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client mdns samba-client ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+nm-shared
+  target: ACCEPT
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcp dns ssh
+  ports: 
+  protocols: icmp ipv6-icmp
+  forward: no
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+	rule priority="32767" reject
+
+public (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+trusted
+  target: ACCEPT
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+work
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --list-all-zones [K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kinfo-zone=public b[K
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kadd-port=9090/tcp --add-port=[K[K[K[K[K[Ks[K-ser[K[K[K[K[K[K[K[K[K
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-port=9090/tcp [K[K[K[K[K[K[K[K[K[K[K[K[K[Kservice=sftp 
+[?2004l[91mError: INVALID_SERVICE: sftp[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=sftp [1P [1P [1P [1P f t p 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=ftp [1@s[C[C[C[C[1@port=9090/tc[C[C[1Pinfo-zone=public[C[1@add-port=9090/tcp[C[1Pinfo-zone=public[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client ftp http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp 9090/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ systemc[K[K[K[K[K[K[Ksudo firewall-cmd --info-zone=public [1Padd-service=ftp[C[1@s[C[C[C[C[1@port=9090/tc[C[C[1Pinfo-zone=public[C[2Plist-all-zones[Csystemctl enable --now firewalld[2Pfirewall-cmd --list-all-zones [K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kremove-port=9090/tcp 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-port=9090/tcp [4Pinfo-zone=public[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client ftp http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kpermanent 
+[?2004l[91musage: see firewall-cmd man page
+No option specified.[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --permanent [7@info-zone=public[C[4@remove-port=9090/tcp[C[4Pinfo-zone=public[C[7Ppermanent[C[Ksudo firewall-cmd --permanent [Ksudo firewall-cmd --permanent [K[K[K[K[K[K[K[K[K[K
+Display all 100 possibilities? (y or n)
+--add-forward                         --info-icmptype=                      --query-masquerade
+--add-forward-port=                   --info-ipset=                         --query-panic
+--add-icmp-block=                     --info-service=                       --query-port=
+--add-icmp-block-inversion            --info-zone=                          --query-protocol=
+--add-interface=                      --list-all                            --query-rich-rule=
+--add-lockdown-whitelist-command=     --list-all-zones                      --query-service=
+--add-lockdown-whitelist-context=     --list-forward-ports                  --query-source=
+--add-lockdown-whitelist-uid=         --list-icmp-blocks                    --query-source-port=
+--add-lockdown-whitelist-user=        --list-interfaces                     --reload
+--add-masquerade                      --list-lockdown-whitelist-commands    --remove-forward
+--add-port=                           --list-lockdown-whitelist-contexts    --remove-forward-port=
+--add-protocol=                       --list-lockdown-whitelist-uids        --remove-icmp-block=
+--add-rich-rule=                      --list-lockdown-whitelist-users       --remove-icmp-block-inversion
+--add-service=                        --list-ports                          --remove-interface=
+--add-source=                         --list-protocols                      --remove-lockdown-whitelist-command=
+--add-source-port=                    --list-rich-rules                     --remove-lockdown-whitelist-context=
+--change-interface=                   --list-services                       --remove-lockdown-whitelist-uid=
+--change-source=                      --list-source-ports                   --remove-lockdown-whitelist-user=
+--change-zone=                        --list-sources                        --remove-masquerade
+--complete-reload                     --lockdown-off                        --remove-port=
+--direct                              --lockdown-on                         --remove-protocol=
+--get-active-zones                    --panic-off                           --remove-rich-rule=
+--get-default-zone                    --panic-on                            --remove-service=
+--get-description                     --permanent                           --remove-source=
+--get-helpers                         --query-forward                       --remove-source-port=
+--get-icmptypes                       --query-forward-port=                 --set-default-zone=
+--get-ipset-types                     --query-icmp-block=                   --set-description=
+--get-log-denied                      --query-icmp-block-inversion          --set-log-denied=
+--get-services                        --query-interface=                    --set-short=
+--get-short                           --query-lockdown                      --state
+--More--[K--get-zone-of-interface=              --query-lockdown-whitelist-command=   --version
+--get-zones                           --query-lockdown-whitelist-context=   --zone=
+--help                                --query-lockdown-whitelist-uid=       
+--info-helper=                        --query-lockdown-whitelist-user=      
+]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --[Ksudo firewall-cmd --[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K--run[K[K[K[Kfirewall-cmd --info-zone=public [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Krun[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7msudo firewall-cmd --runtime-to-permanent[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo firewall-cmd --runtime-to-permanent
+[?2004l[91mWarning: NOT_ENABLED: ens33[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ [7msudo firewall-cmd --reload[27msudo firewall-cmd --reload
+[?2004lsuccess
+^[[A[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --reload[K[K[K[K[K[K[K-permanent --list-all
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ [7msudo firewall-cmd --get-active-zones[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo firewall-cmd --get-active-zones
+[?2004ldocker
+  interfaces: docker0
+public
+  interfaces: ens33 ens37
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 15:16:38+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 15:49:42+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ [7msudo firewall-cmd --zone=public --list-all[27m
+[7msudo firewall-cmd --permanent --zone=public --list-all[27m
+[7msudo firewall-cmd --get-active-zones[27m[A[Asudo firewall-cmd --zone=public --list-all
+sudo firewall-cmd --permanent --zone=public --list-all
+sudo firewall-cmd --get-active-zones
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+public
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+docker
+  interfaces: docker0
+public
+  interfaces: ens37 ens33
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --get-active-zones[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kexit 
+[?2004lexit
+
+Script done on 2026-12-29 15:50:54+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 15:50:55+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firw[Kewall-cmd --add-port=ssh https http 
+[?2004lusage: see firewall-cmd man page
+firewall-cmd: error: unrecognized arguments: https http
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-port=ssh https http [1P[1P[1P[1P[1@s[1@e[1@r[1@v[1@i[1@c[2@e=[1P
+[?2004lusage: see firewall-cmd man page
+firewall-cmd: error: unrecognized arguments: https http
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=ssh https http [1P[1@,[C[C[C[C[C[C[1P[1@,
+[?2004l[91mError: INVALID_SERVICE: ssh,https,http[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=ssh,https,http [1P[1P[C[1P[1P[1P[1P[1P[1P[C[1P[1P[1P [K
+[?2004l[91mWarning: ALREADY_ENABLED: 'ssh' already in 'public'[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=ssh[K[K[Khttps
+[?2004l[91mWarning: ALREADY_ENABLED: 'https' already in 'public'[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=https[K[K[K[K[Khttp 
+[?2004l[91mWarning: ALREADY_ENABLED: 'http' already in 'public'[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=http [K[K[K[K[K[K[K[K[K[K[K[K[Kport=8080/tcp 
+[?2004l[91mWarning: ALREADY_ENABLED: '8080:tcp' already in 'public'[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo -[Kfirewall-cmd --info-zone=public 
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Klist-ac[K[K[K[K[K[K[K[K-gret[K[K[Ket-active-zones 
+[?2004ldocker
+  interfaces: docker0
+public
+  interfaces: ens37 ens33
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --get-active-zones [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kinfo-zone=public --list-s[Kall
+[?2004l[91musage: see firewall-cmd man page
+Wrong usage of --get-zones | --get-services | --get-icmptypes | --get-policies.[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --info-zone=public --list-all[1P[1P[1P[1P[1P[1P
+[?2004lusage: see firewall-cmd man page
+firewall-cmd: error: unrecognized arguments: -zone=public
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd -zone=public --list-all[1@-
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent 
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent [K[1P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[6@-info-[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[10Pget-active-zones info-zone=public[C[1@add-port=8080/tcp[C[1Pservice=htt[C[Cs[2Pssh --permanent 
+[?2004l[91mWarning: ALREADY_ENABLED: ssh[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=ssh --permanent [1P[1P[1P[1@h[1@t[1@t[1@p
+[?2004l[91mWarning: ALREADY_ENABLED: http[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=http --permanent [1@s
+[?2004l[91mWarning: ALREADY_ENABLED: https[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-service=https --permanent [1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@p[1@o[1@r[1@t[1@=[1@9[1@0[1P[1P[1@8[1@0[1@8[1@0[C[1@ 
+[?2004l[91mError: INVALID_PORT: bad port (most likely missing protocol), correct syntax is portid[-portid]/protocol[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --add-port=8080  --permanent [1@/[1@t[1@c[1@p
+[?2004l[91mWarning: ALREADY_ENABLED: 8080:tcp[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ [H[2J]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo fitr[K[Krewall-cmd --o[Kzp[Kone=public --lia[Kst-all 
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all ==per[K[K[K[K[K--permanent 
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kreload 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --reload [28@zone=public --list-all --permanent[C
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ systen[Kmctl [K[K[K[K[K[K[K[K[K[Ksudo firewall-cmd --fet[K[K[Kger[Kt-active-zones 
+[?2004ldocker
+  interfaces: docker0
+public
+  interfaces: ens33 ens37
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --get-active-zones [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ksudo firewall-cmd --get-active-zones [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kzone=public --list-all --permanent reload [K[28@zone=public --list-all --permanent[C
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 15:56:00+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 15:59:46+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit [50@sudo firewall-cmd --zone=public --list-all --permanen[C[C
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ [H[2J]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent 
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo --remove-timestamp [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K--[K[K[Kfi[K[K firewall-cmd --lu[K[Kremove-service=dgp --permanent 
+[?2004l[91mWarning: NOT_ENABLED: dgp[00m
+success
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=dgp --permanent [C[C[C[C[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P [K[K[C[C[1@-[C[C[1@-[1@p[1@e[1@r[6@manent[1@ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[Kcoc[91mAuthorization failed.
+    Make sure polkit agent is running or run the application as superuser.[00m
+^C[?2004l[?2004h[?2004l
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=dgp --permanent [1P[1P[1P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ksudo firewall-cmd --remove-service= --permanent [K[K[K[K[K[K[K[K[K[K[K[K[C[1@ [1@-[1@-[1@p[1@e[1@r[6@manent[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cc o c k [91mAuthorization failed.
+    Make sure polkit agent is running or run the application as superuser.[00m
+^C[?2004l[?2004h[?2004l
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service= --permanent [1@c[1@o[1@c[1@k[1@p[1@i[1@t
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=cockpit --permanent [C[C[1P[1P[1P[1P[1P[1P[1P[1@d[1@h[1@c[1@p[1@v[1@6[1@-[1@c[5@lient
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=dhcpv6-client --permanent [C[C[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@n[1@f[1@s
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=nfs --permanent [C[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@p[1@o[1@e[1P[1@r[1@t[1@s[1P[1@=[1@8[1@0[1@8[1@1
+[?2004l[91mError: INVALID_PORT: bad port (most likely missing protocol), correct syntax is portid[-portid]/protocol[00m
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-port=8081 --permanent [1@/[1@t[1@c[1@p
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-port=8081/tcp --permanent [C[1P[1@2
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-port=8082/tcp --permanent [1P[1@3
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo ful[K[Kilewal-c[K[K[K[K[K[K[K[Kirewallp-[K[K-cmd --zone=public --lista[K-all 
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: bgp cockpit dhcpv6-client http https nfs ssh
+  ports: 8080/tcp 7070/tcp 8081/tcp 8082/tcp 8083/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent 
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: bgp http https ssh
+  ports: 8080/tcp 7070/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent [K[10@remove-port=8083/tcp --permanent[C[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@s[1@e[1@r[5@vice=[1@b[1@g[1@p
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-service=bgp --permanent [4@zone=public --list-all[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: http https ssh
+  ports: 8080/tcp 7070/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firews[Kall-cmd --reload 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --reload [28@zone=public --list-all --permanent[C
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: http https ssh
+  ports: 8080/tcp 7070/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent [K[K[K[K[K[K[K[K[K[K[K[K
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: http https ssh
+  ports: 8080/tcp 7070/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit
+[?2004lexit
+
+Script done on 2026-12-29 16:03:08+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-29 16:04:13+02:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="124" LINES="31"]
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exitsudo firewall-cmd --zone=public --list-all --permanent reload [K[28@zone=public --list-all --permanent[C[4Premove-service=bgp[C[C[C[C[C[C[C[C[C[C[C[C[C[4@zone=public --list-all[C[C[C[C[C[C[C[C[C[C[C[C[C[K[10@remove-port=8083/tcp --permanent[C[1P[1P[1P[1P[1@7[1@-[1P[1@0[1@7[1@0
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --remove-port=7070/tcp --permanent [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[Ksudo firewall-cmd --remove-port=7070/tcp --permanent [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[Ksudo firewall-cmd --zone=public --list-all 
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: http https ssh
+  ports: 8080/tcp 7070/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all [10@remove-port=7070/tcp --permanent[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[Ksudo firewall-cmd --zone=public --list-all --permanent 
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: http https ssh
+  ports: 8080/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent [K[10@remove-port=7070/tcp --permanent[C[10Pzone=public --list-all[C--permanent [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ksudo firewall-cmd --zone=public --list-all --permanent [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K-reload 
+[?2004lsuccess
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --reload [28@zone=public --list-all --permanent[C
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: http https ssh
+  ports: 8080/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ sudo firewall-cmd --zone=public --list-all --permanent reload [K[28@zone=public --list-all --permanent[C[K[K[K[K[K[K[K[K[K[K[K[K\[K
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens33 ens37
+  sources: 
+  services: http https ssh
+  ports: 8080/tcp 2202/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;ahmed@lab-vm: ~/case-study02ahmed@lab-vm:~/case-study02$ exit 
+[?2004lexit
+
+Script done on 2026-12-29 16:04:52+02:00 [COMMAND_EXIT_CODE="0"]
