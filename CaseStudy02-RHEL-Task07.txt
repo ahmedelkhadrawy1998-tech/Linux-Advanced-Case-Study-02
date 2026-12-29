@@ -1,0 +1,45 @@
+Linux Advanced Case Study 02 - Firewall Management with Firewalld
+Task 07 - RHEL Administration Practice
+Ahmed Atef Elkhadrawy | G29 | 29 December 2026
+
+Written solution - commands reviewed from the student's supplied answer.
+This file is not a terminal recording. Successful execution on RHEL was
+not independently verified.
+
+1. Inspect firewalld and identify the active zone
+sudo firewall-cmd --state
+sudo firewall-cmd --get-active-zones
+sudo firewall-cmd --zone=public --list-all
+
+2. Configure runtime service and port rules
+sudo firewall-cmd --zone=public --add-service=http
+sudo firewall-cmd --zone=public --add-service=https
+sudo firewall-cmd --zone=public --add-port=8080/tcp
+sudo firewall-cmd --zone=public --list-services
+sudo firewall-cmd --zone=public --list-ports
+
+3. Save the runtime configuration and reload
+sudo firewall-cmd --runtime-to-permanent
+sudo firewall-cmd --reload
+
+4. Verify runtime and permanent configuration
+sudo firewall-cmd --zone=public --query-service=http
+sudo firewall-cmd --zone=public --query-service=https
+sudo firewall-cmd --zone=public --query-port=8080/tcp
+sudo firewall-cmd --zone=public --list-all
+sudo firewall-cmd --permanent --zone=public --list-services
+sudo firewall-cmd --permanent --zone=public --list-ports
+
+Expected verification (not recorded output):
+- HTTP and HTTPS are allowed in the public zone.
+- 8080/tcp is allowed in the public zone.
+- All three query commands return yes after reload.
+- The permanent configuration contains the same required rules.
+
+Environment note:
+A separate attempt on RHEL 9.4 (Plow) could not install firewalld:
+  package firewalld is not installed
+  No match for argument: firewalld
+  Error: Unable to find a match: firewalld
+The commands above are the written solution, not evidence of a successful
+run in that environment.
